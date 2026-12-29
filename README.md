@@ -1,38 +1,13 @@
-### Hi there 👋, I'm Eduardo Angeli
+# Olá, eu sou o Eduardo Angeli 👋
 
-<!--
-**angeliedu/angeliedu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Contador que gosta de tecnologia. Crio ferramentas para contabilidade e mercado financeiro com Python e Claude.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[terminal-brasil](https://github.com/angeliedu/terminal-brasil)**: bolsa, juros, inflação e notícias do Brasil em uma tela só
+- **[ecd-referencial-audit](https://github.com/angeliedu/ecd-referencial-audit)**: confere o plano de contas referencial da ECD (SPED Contábil)
+- **[smartcredit](https://github.com/angeliedu/smartcredit)**: projeto final do curso de BIA no Fanshawe College
 
-<div>
-  <a href="https://github.com/angeliedu">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=angeliedu&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=angeliedu&layout=compact&langs_count=7&theme=dark"/>
-</div>
-  
- 
-<div style="display: inline_block"><br>
-   <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-</div>
-  
-<div>
-<a href="https://www.linkedin.com/in/eduardo-angeli/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-<a href = "mailto:eduardofangeli@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-angeli/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardofangeli@gmail.com)
 
-
-</div>
-  
-  
-
-![Snake animation](https://github.com/angeliedu/angeliedu/blob/main/github-contribution-grid-snake.svg)
+![Animação da cobrinha](https://github.com/angeliedu/angeliedu/blob/main/github-contribution-grid-snake.svg)
