@@ -1,13 +1,13 @@
-# Olá, eu sou o Eduardo Angeli 👋
+# Hi, I'm Eduardo Angeli 👋
 
-Contador que gosta de tecnologia. Crio ferramentas para contabilidade e mercado financeiro com Python e Claude.
+Accountant in Brazil who loves technology. I build accounting and financial market tools with Python and Claude.
 
-## Projetos
+## Projects
 
-- **[terminal-brasil](https://github.com/angeliedu/terminal-brasil)**: bolsa, juros, inflação e notícias do Brasil em uma tela só
-- **[ecd-referencial-audit](https://github.com/angeliedu/ecd-referencial-audit)**: confere o plano de contas referencial da ECD (SPED Contábil)
-- **[smartcredit](https://github.com/angeliedu/smartcredit)**: projeto final do curso de BIA no Fanshawe College
+- **[terminal-brasil](https://github.com/angeliedu/terminal-brasil)**: Brazilian stocks, interest rates, inflation and news on a single terminal screen
+- **[ecd-referencial-audit](https://github.com/angeliedu/ecd-referencial-audit)**: checks how a company's chart of accounts maps to the Brazilian tax authority's reference chart (SPED/ECD)
+- **[smartcredit](https://github.com/angeliedu/smartcredit)**: capstone project for the BIA course at Fanshawe College, Canada
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-angeli/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardofangeli@gmail.com)
 
-![Animação da cobrinha](https://github.com/angeliedu/angeliedu/blob/main/github-contribution-grid-snake.svg)
+![Snake animation](https://github.com/angeliedu/angeliedu/blob/main/github-contribution-grid-snake.svg)
